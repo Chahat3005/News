@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Shout News Application</string>
+    <string name="first_to_know">First to know</string>
+    <string name="all_news_in_one_place_be_the_first_to_know_last_news">All news in one place, be\nthe first to know last news</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in_with_facebook">Sign In with Facebook</string>
+    <string name="don_t_have_an_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in_with_google">Sign In with Google</string>
+    <string name="next">Next</string>
+    <string name="email_address">Email Address</string>
+    <string name="verification_code">Verification Code ✅</string>
+    <string name="you_need_to_enter_4_digit_code_we_send_to_your_email_address">You need to enter 4-digit code we send to\nyour email address.</string>
+    <string name="create_new_password">Create New Password 🔒</string>
+    <string name="remember_the_password">Remember the password?</string>
+    <string name="try_again">Try Again</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="confirm">Confirm</string>
+    <string name="don_t_receive_an_email">Don\'t receive an email?</string>
+    <string name="send_again">Send Again</string>
+    <string name="already_have_an_account">Already Have an Account?</string>
+    <string name="sign_in">Sign In</string>
+    <string name="thousands_of_articles_in_each_category">Thousands of articles in each category</string>
+    <string name="categories">Categories</string>
+    <string name="sports">🏈   Sports</string>
+    <string name="politics">⚖️   Politics</string>
+    <string name="life">🌞   Life</string>
+    <string name="gaming">🎮   Gaming</string>
+    <string name="nature">🌴   Nature</string>
+    <string name="animals">🐻   Animals</string>
+    <string name="food">🍔   Food</string>
+    <string name="art">🎨   Art</string>
+    <string name="fashion">👗   Fashion</string>
+    <string name="history">📜   History</string>
+    <string name="covid_19">😷   Covid-19</string>
+    <string name="middle_east">⚔️   Middle East</string>
+    <string name="article_result_text_1">Leads in individual states may change from one party to another as all the votes are counted. Select a state for detailed results, and select the Senate, House or Governor tabs to view those races.</string>
+    <string name="article_result_text_2">For more detailed state results click on the States A-Z links at the bottom of this page. Results source: NEP/Edison via Reuters.</string>
+    <string name="article_result_text_3">Leads in individual states may change from one party to another as all the votes are counted. Select a state for detailed results, and select the Senate, House or Governor tabs to view those races.</string>
+    <string name="article_result_text_4">For more detailed state results click on the States A-Z links at the bottom of this page. Results source: NEP/Edison via Reuters.</string>
+<string name="sports_article_1">In a stunning display of skill and grace, 16-year-old gymnastics sensation, Emily Hernandez, soared to victory, clinching the coveted gold medal with a flawless floor routine at the International Gymnastics Championship held in New York City.</string>
+    <string name="sports_article_2">The arena buzzed with anticipation as Emily took her position on the springboard. With a steely determination in her eyes, she launched into her routine, executing a series of breathtaking flips, spins, and twists that left the crowd in awe. </string>
+    <string name="sports_article_3">In a stunning display of skill and grace, 16-year-old gymnastics sensation, Emily Hernandez, soared to victory, clinching the coveted gold medal with a flawless floor routine at the International Gymnastics Championship held in New York City.</string>
+
+    <string name="sports_article_4">The arena buzzed with anticipation as Emily took her position on the springboard. With a steely determination in her eyes, she launched into her routine, executing a series of breathtaking flips, spins, and twists that left the crowd in awe.</string>
+
+    <string name="sports_article_5">Her impeccable timing and seamless transitions showcased years of dedicated training and unwavering commitment to her craft.</string>
+ <string name="sports_article_6">In a stunning display of skill and grace, 16-year-old gy as Emily seamlessly combined explosive tumbling passes with captivating dance elements, all choreographed to a mesmerizing musical backdrop. Her performance seemed to tran</string>
+</resources>
